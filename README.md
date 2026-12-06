@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/subd02/Leet-journey/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3110-score-of-a-string](https://github.com/subd02/Leet-journey/tree/master/3110-score-of-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/subd02/Leet-journey/tree/master/3498-reverse-degree-of-a-string) |
+| [3986-number-of-elapsed-seconds-between-two-times](https://github.com/subd02/Leet-journey/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
 | [4030-check-ascii-palindromic](https://github.com/subd02/Leet-journey/tree/master/4030-check-ascii-palindromic) |
 ## Stack
 |  |
@@ -243,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3870-count-commas-in-range](https://github.com/subd02/Leet-journey/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/subd02/Leet-journey/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/subd02/Leet-journey/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3986-number-of-elapsed-seconds-between-two-times](https://github.com/subd02/Leet-journey/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
 | [4061-minimum-queen-moves-to-reach-target](https://github.com/subd02/Leet-journey/tree/master/4061-minimum-queen-moves-to-reach-target) |
 ## Recursion
 |  |
