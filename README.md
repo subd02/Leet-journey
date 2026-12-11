@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/subd02/Leet-journey/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3110-score-of-a-string](https://github.com/subd02/Leet-journey/tree/master/3110-score-of-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/subd02/Leet-journey/tree/master/3498-reverse-degree-of-a-string) |
+| [3926-count-valid-word-occurrences](https://github.com/subd02/Leet-journey/tree/master/3926-count-valid-word-occurrences) |
 | [3986-number-of-elapsed-seconds-between-two-times](https://github.com/subd02/Leet-journey/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
 | [4030-check-ascii-palindromic](https://github.com/subd02/Leet-journey/tree/master/4030-check-ascii-palindromic) |
 ## Stack
@@ -104,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/subd02/Leet-journey/tree/master/0567-permutation-in-string) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/subd02/Leet-journey/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/subd02/Leet-journey/tree/master/3718-smallest-missing-multiple-of-k) |
+| [3926-count-valid-word-occurrences](https://github.com/subd02/Leet-journey/tree/master/3926-count-valid-word-occurrences) |
 | [4048-count-values-with-equally-spaced-occurrences-i](https://github.com/subd02/Leet-journey/tree/master/4048-count-values-with-equally-spaced-occurrences-i) |
 ## Sliding Window
 |  |
@@ -148,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3875-construct-uniform-parity-array-i](https://github.com/subd02/Leet-journey/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/subd02/Leet-journey/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3917-count-indices-with-opposite-parity](https://github.com/subd02/Leet-journey/tree/master/3917-count-indices-with-opposite-parity) |
+| [3926-count-valid-word-occurrences](https://github.com/subd02/Leet-journey/tree/master/3926-count-valid-word-occurrences) |
 | [3978-unique-middle-element](https://github.com/subd02/Leet-journey/tree/master/3978-unique-middle-element) |
 | [4048-count-values-with-equally-spaced-occurrences-i](https://github.com/subd02/Leet-journey/tree/master/4048-count-values-with-equally-spaced-occurrences-i) |
 | [4056-number-of-intersecting-interval-pairs-i](https://github.com/subd02/Leet-journey/tree/master/4056-number-of-intersecting-interval-pairs-i) |
@@ -297,6 +300,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/subd02/Leet-journey/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/subd02/Leet-journey/tree/master/0387-first-unique-character-in-a-string) |
 | [0912-sort-an-array](https://github.com/subd02/Leet-journey/tree/master/0912-sort-an-array) |
+| [3926-count-valid-word-occurrences](https://github.com/subd02/Leet-journey/tree/master/3926-count-valid-word-occurrences) |
 | [3978-unique-middle-element](https://github.com/subd02/Leet-journey/tree/master/3978-unique-middle-element) |
 ## Design
 |  |
