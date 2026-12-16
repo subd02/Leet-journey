@@ -252,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3876-construct-uniform-parity-array-ii](https://github.com/subd02/Leet-journey/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3945-digit-frequency-score](https://github.com/subd02/Leet-journey/tree/master/3945-digit-frequency-score) |
 | [3986-number-of-elapsed-seconds-between-two-times](https://github.com/subd02/Leet-journey/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
+| [4000-largest-integer-with-given-digit-sum](https://github.com/subd02/Leet-journey/tree/master/4000-largest-integer-with-given-digit-sum) |
 | [4061-minimum-queen-moves-to-reach-target](https://github.com/subd02/Leet-journey/tree/master/4061-minimum-queen-moves-to-reach-target) |
 ## Recursion
 |  |
@@ -360,6 +361,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/subd02/Leet-journey/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/subd02/Leet-journey/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/subd02/Leet-journey/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
+| [4000-largest-integer-with-given-digit-sum](https://github.com/subd02/Leet-journey/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## Depth-First Search
 |  |
 | ------- |
