@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/subd02/Leet-journey/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3110-score-of-a-string](https://github.com/subd02/Leet-journey/tree/master/3110-score-of-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/subd02/Leet-journey/tree/master/3498-reverse-degree-of-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/subd02/Leet-journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3926-count-valid-word-occurrences](https://github.com/subd02/Leet-journey/tree/master/3926-count-valid-word-occurrences) |
 | [3986-number-of-elapsed-seconds-between-two-times](https://github.com/subd02/Leet-journey/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
 | [4030-check-ascii-palindromic](https://github.com/subd02/Leet-journey/tree/master/4030-check-ascii-palindromic) |
@@ -105,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/subd02/Leet-journey/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/subd02/Leet-journey/tree/master/0567-permutation-in-string) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/subd02/Leet-journey/tree/master/3471-find-the-largest-almost-missing-integer) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/subd02/Leet-journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/subd02/Leet-journey/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3926-count-valid-word-occurrences](https://github.com/subd02/Leet-journey/tree/master/3926-count-valid-word-occurrences) |
 | [3945-digit-frequency-score](https://github.com/subd02/Leet-journey/tree/master/3945-digit-frequency-score) |
@@ -282,6 +284,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0912-sort-an-array](https://github.com/subd02/Leet-journey/tree/master/0912-sort-an-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/subd02/Leet-journey/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/subd02/Leet-journey/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/subd02/Leet-journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4056-number-of-intersecting-interval-pairs-i](https://github.com/subd02/Leet-journey/tree/master/4056-number-of-intersecting-interval-pairs-i) |
 ## Heap (Priority Queue)
 |  |
@@ -306,6 +309,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/subd02/Leet-journey/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/subd02/Leet-journey/tree/master/0387-first-unique-character-in-a-string) |
 | [0912-sort-an-array](https://github.com/subd02/Leet-journey/tree/master/0912-sort-an-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/subd02/Leet-journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3926-count-valid-word-occurrences](https://github.com/subd02/Leet-journey/tree/master/3926-count-valid-word-occurrences) |
 | [3978-unique-middle-element](https://github.com/subd02/Leet-journey/tree/master/3978-unique-middle-element) |
 ## Design
@@ -363,6 +367,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/subd02/Leet-journey/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/subd02/Leet-journey/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/subd02/Leet-journey/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/subd02/Leet-journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4000-largest-integer-with-given-digit-sum](https://github.com/subd02/Leet-journey/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## Depth-First Search
 |  |
