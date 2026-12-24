@@ -245,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/subd02/Leet-journey/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/subd02/Leet-journey/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/subd02/Leet-journey/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/subd02/Leet-journey/tree/master/0319-bulb-switcher) |
 | [0342-power-of-four](https://github.com/subd02/Leet-journey/tree/master/0342-power-of-four) |
 | [0412-fizz-buzz](https://github.com/subd02/Leet-journey/tree/master/0412-fizz-buzz) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/subd02/Leet-journey/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
@@ -478,6 +479,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/subd02/Leet-journey/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/subd02/Leet-journey/tree/master/0319-bulb-switcher) |
 ## Minimax
 |  |
 | ------- |
